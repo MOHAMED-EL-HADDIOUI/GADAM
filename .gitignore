@@ -1,0 +1,19 @@
+# Local databases and personal records
+*.db
+*.sqlite
+*.sqlite3
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Virtual environments and editor files
+.venv/
+venv/
+.idea/
+.vscode/
